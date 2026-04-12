@@ -20,7 +20,7 @@ public class AccountApplication {
         // Variables
         String username;
         String password;
-        String phone;
+        int phone;
 
         // User input
         System.out.print("Enter username: ");
